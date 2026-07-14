@@ -7,6 +7,7 @@ import {
 } from 'framer-motion'
 import { Leaf, ShieldCheck, Clock, BadgeCheck } from 'lucide-react'
 import { useRef, type MouseEvent } from 'react'
+import { DesignerCredit } from './DesignerCredit'
 
 const IMG =
   'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=80'
@@ -120,6 +121,8 @@ export function WhyLuxeShine() {
               </motion.li>
             ))}
           </ul>
+
+          <DesignerCredit className="mt-10" tone="on-dark" />
         </div>
 
         <motion.div

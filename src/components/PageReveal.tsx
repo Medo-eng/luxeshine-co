@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 
+import { DesignerCredit } from './DesignerCredit'
+
 interface PageRevealProps {
   onComplete: () => void
 }
@@ -15,8 +17,8 @@ export function PageReveal({ onComplete }: PageRevealProps) {
       onComplete()
       return
     }
-    const hide = window.setTimeout(() => setShow(false), 2100)
-    const done = window.setTimeout(() => onComplete(), 2650)
+    const hide = window.setTimeout(() => setShow(false), 2600)
+    const done = window.setTimeout(() => onComplete(), 3150)
     return () => {
       window.clearTimeout(hide)
       window.clearTimeout(done)
@@ -71,6 +73,14 @@ export function PageReveal({ onComplete }: PageRevealProps) {
             >
               Pristine by design
             </motion.p>
+            <motion.div
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 0.85, duration: 0.5 }}
+              className="mt-6"
+            >
+              <DesignerCredit tone="on-dark" className="text-xs sm:text-sm" />
+            </motion.div>
           </motion.div>
 
           <motion.div

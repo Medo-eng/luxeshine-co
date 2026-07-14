@@ -4,6 +4,7 @@ import { AnimatePresence, motion, useAnimationControls } from 'framer-motion'
 import confetti from 'canvas-confetti'
 import { Check, Minus, Plus, Sparkles } from 'lucide-react'
 import { AnimatedNumber } from './AnimatedNumber'
+import { DesignerCredit } from './DesignerCredit'
 
 type CleanType = 'express' | 'deep' | 'post'
 
@@ -272,6 +273,7 @@ export function PricingEstimator() {
                 >
                   Calculate another estimate
                 </button>
+                <DesignerCredit className="relative mt-6" tone="dark" />
               </motion.div>
             ) : (
               <motion.div
@@ -561,6 +563,7 @@ export function PricingEstimator() {
                   <p className="mt-3 text-center text-[11px] text-charcoal/45">
                     No payment required · Estimate valid for 14 days
                   </p>
+                  <DesignerCredit className="mt-4 text-center" tone="dark" />
                 </div>
               </motion.div>
             )}

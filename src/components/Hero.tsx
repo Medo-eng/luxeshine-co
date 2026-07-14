@@ -2,6 +2,7 @@ import { motion, useScroll, useTransform } from 'framer-motion'
 import { ArrowRight, Star } from 'lucide-react'
 import { useRef } from 'react'
 import { MagneticLink, RevealWords, useTilt } from './MotionBits'
+import { DesignerCredit } from './DesignerCredit'
 
 const HERO_IMG =
   'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80'
@@ -145,6 +146,15 @@ export function Hero({ ready }: { ready: boolean }) {
               Rated <span className="font-semibold text-charcoal">4.9/5</span> stars by{' '}
               <span className="font-semibold text-charcoal">250+</span> homeowners in the US.
             </p>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={ready ? { opacity: 1 } : { opacity: 0 }}
+            transition={{ duration: 0.6, delay: 1.2 }}
+            className="mt-5"
+          >
+            <DesignerCredit tone="dark" />
           </motion.div>
         </div>
 

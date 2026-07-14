@@ -1,6 +1,7 @@
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { ClipboardList, Sparkles, CalendarCheck } from 'lucide-react'
 import { useRef } from 'react'
+import { DesignerCredit } from './DesignerCredit'
 
 const steps = [
   {
@@ -95,6 +96,10 @@ export function Process() {
               </motion.li>
             ))}
           </ol>
+        </div>
+
+        <div className="mt-14 text-center">
+          <DesignerCredit tone="dark" />
         </div>
       </div>
     </section>
